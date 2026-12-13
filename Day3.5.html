@@ -81,7 +81,48 @@
     </tfoot>
 </table>
 
-
+  <!-- Pizza ordering -->
+  <form action="">
+    <p>Your information </p>
+    <label>Name: <input type="text" name="" placeholder="Name"></label>
+    <br /><br />
+    <label>Address: <input type="text" name="" placeholder="You Address "></label>
+    <br /><br />
+    <label>Telephone Number: <input type="tel" name="" placeholder="phone Number "></label>
+    <br /><br />
+    <label>Email:<input type="email" name="" placeholder="Your Email "></label>
+    <br /><br />
+    <label for="area">Delivery interactions:</label>
+    
+    <textarea name="" id="area" cols="30" rows="5" placeholder="No more than 400 characters" maxlength="400"></textarea>
+    
+    <p>Design Your Dream Pizza:</p>
+    <p>Crust(choose one):</p>
+    <ul>
+      <li><input type="radio" name="Crust" checked>Classic white</li>
+      <li><input type="radio" name="Crust"> Multigrain</li>
+      <li><input type="radio" name="Crust"> Cheese-stuffed crust</li>
+      <li><input type="radio" name="Crust"> Gluten-free</li>
+    </ul>
+    
+    <p>Topping(choose as many as you want):</p>
+    <ul>
+      <li> <input type="checkbox" name="Topping" checked> Red sauce</li>
+      <li> <input type="checkbox" name="Topping"> White sauce</li>
+      <li> <input type="checkbox" name="Topping">Mozzarella cheese</li>
+      <li> <input type="checkbox" name="Topping"> pepperoni</li>
+      <li> <input type="checkbox" name="Topping"> Mushrooms</li>
+      <li> <input type="checkbox" name="Topping">peppers</li>
+      <li> <input type="checkbox" name="Topping">Anchovies</li>
+    </ul>
+    
+    <p>Number:</p>
+    <label for="num">How many pizzas:</label>
+    <input type="number" name="number" min="1" step="1" value="1" id="num">
+    <br> <br>
+    <input type="submit" value="Bring me a pizza!">
+  </form>
+  
 </body>
 
 </html>
